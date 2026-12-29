@@ -1,0 +1,12 @@
+#ifndef CLEVER_HARBOR_H
+#define CLEVER_HARBOR_H
+
+#include <string>
+#include <vector>
+
+void expand_continued_fraction();
+void count_balanced_parentheses();
+void find_maximal_square_area();
+void find_nth_set_bit();
+
+#endif
