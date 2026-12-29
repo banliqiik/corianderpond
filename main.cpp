@@ -9,6 +9,8 @@ static void run_ops() {
     count_balanced_parentheses();
     find_maximal_square_area();
     find_nth_set_bit();
+    title_case_words();
+    multiply_carryless_gf2();
 }
 
 int main() {

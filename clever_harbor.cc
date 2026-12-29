@@ -64,3 +64,32 @@ void find_nth_set_bit() {
     int result = position;
     (void)result;
 }
+
+void title_case_words() {
+    std::string sentence = "the lord of the rings";
+    bool start_of_word = true;
+    for (char& c : sentence) {
+        if (c == ' ') {
+            start_of_word = true;
+        } else if (start_of_word && c >= 'a' && c <= 'z') {
+            c = static_cast<char>(c - 32);
+            start_of_word = false;
+        } else {
+            start_of_word = false;
+        }
+    }
+    (void)sentence.size();
+}
+
+void multiply_carryless_gf2() {
+    unsigned int a = 0b1011u;
+    unsigned int b = 0b1101u;
+    unsigned int product = 0u;
+    for (unsigned int bit = 0; bit < 16u; ++bit) {
+        if ((b >> bit) & 1u) {
+            product ^= a << bit;
+        }
+    }
+    unsigned int result = product;
+    (void)result;
+}
