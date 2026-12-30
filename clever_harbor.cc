@@ -76,3 +76,32 @@ void multiply_carryless_gf2() {
     unsigned int result = product;
     (void)result;
 }
+
+void count_balanced_parentheses() {
+    int pairs = 4;
+    std::vector<std::string> level = {""};
+    for (int step = 0; step < 2 * pairs; ++step) {
+        std::vector<std::string> next;
+        for (const std::string& s : level) {
+            int balance = 0;
+            for (char c : s) balance += (c == '(') ? 1 : -1;
+            if (static_cast<int>(s.size()) - balance < pairs * 2 - static_cast<int>(s.size())) next.push_back(s + '(');
+            if (balance > 0) next.push_back(s + ')');
+        }
+        level.swap(next);
+    }
+    std::size_t dyck_words = level.size();
+    (void)dyck_words;
+}
+
+void detect_trimorphic_number() {
+    long long n = 49;
+    long long cube = n * n * n;
+    long long place = 1, t = n;
+    while (t > 0) {
+        place *= 10;
+        t /= 10;
+    }
+    bool trimorphic = cube % place == n;
+    (void)trimorphic;
+}
