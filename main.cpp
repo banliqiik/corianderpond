@@ -6,7 +6,6 @@ extern "C" void golden_cove();
 
 static void run_ops() {
     expand_continued_fraction();
-    count_balanced_parentheses();
     find_maximal_square_area();
     find_nth_set_bit();
     title_case_words();

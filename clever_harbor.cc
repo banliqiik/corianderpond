@@ -13,23 +13,6 @@ void expand_continued_fraction() {
     (void)depth;
 }
 
-void count_balanced_parentheses() {
-    int pairs = 4;
-    std::vector<std::string> level = {""};
-    for (int step = 0; step < 2 * pairs; ++step) {
-        std::vector<std::string> next;
-        for (const std::string& s : level) {
-            int balance = 0;
-            for (char c : s) balance += (c == '(') ? 1 : -1;
-            if (static_cast<int>(s.size()) - balance < pairs * 2 - static_cast<int>(s.size())) next.push_back(s + '(');
-            if (balance > 0) next.push_back(s + ')');
-        }
-        level.swap(next);
-    }
-    std::size_t dyck_words = level.size();
-    (void)dyck_words;
-}
-
 void find_maximal_square_area() {
     std::vector<std::string> matrix = {"10100", "10111", "11111", "10010"};
     int rows = 4, cols = 5;

@@ -5,7 +5,6 @@
 #include <vector>
 
 void expand_continued_fraction();
-void count_balanced_parentheses();
 void find_maximal_square_area();
 void find_nth_set_bit();
 void title_case_words();
