@@ -10,8 +10,6 @@ static void run_ops() {
     find_nth_set_bit();
     title_case_words();
     multiply_carryless_gf2();
-    count_balanced_parentheses();
-    detect_trimorphic_number();
 }
 
 int main() {
